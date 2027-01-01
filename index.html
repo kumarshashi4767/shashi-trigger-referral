@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SHASHI TRIGGER — Get Premium Gaming Control</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(180deg, #1a0510 0%, #020102 100%);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 16px;
+    overflow-x: hidden;
+  }
+  .container { max-width: 420px; width: 100%; }
+
+  .brand {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .brand h1 {
+    color: #FF0039;
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 4px;
+  }
+  .brand p {
+    color: #FF668B;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 4px;
+  }
+
+  .hero-card {
+    background: linear-gradient(135deg, #1E0510, #0A0306);
+    border: 2px solid #FFC107;
+    border-radius: 24px;
+    padding: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .crown {
+    font-size: 48px;
+    margin-bottom: 12px;
+  }
+  .hero-card h2 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+  .hero-card p {
+    color: #A07683;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .referral-box {
+    background: linear-gradient(135deg, #FFC107, #B8860B);
+    color: #1A0A00;
+    border-radius: 18px;
+    padding: 18px;
+    text-align: center;
+    margin-bottom: 16px;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+  }
+  .referral-box .label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+  .referral-box .code {
+    font-size: 34px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin-bottom: 8px;
+  }
+  .referral-box .sub {
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .copy-btn {
+    width: 100%;
+    padding: 14px;
+    background: #1A0A00;
+    color: #FFE082;
+    border: 2px solid #FFC107;
+    border-radius: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: all 0.2s;
+  }
+  .copy-btn:active { transform: scale(0.97); }
+  .copy-btn.copied {
+    background: #38E99B;
+    color: #0A1A10;
+    border-color: #38E99B;
+  }
+
+  .steps {
+    background: #0F0408;
+    border: 1px solid #7A1029;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 16px;
+  }
+  .steps h3 {
+    color: #FFC107;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+  }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 12px;
+  }
+  .step-num {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #FF0039;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-right: 12px;
+  }
+  .step-text {
+    color: #D5B9C6;
+    font-size: 12px;
+    line-height: 1.5;
+    padding-top: 4px;
+  }
+
+  .download-btn {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #FF0039, #72001D);
+    color: #fff;
+    border: 2px solid #FF4D6B;
+    border-radius: 16px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 24px rgba(255, 0, 57, 0.4);
+  }
+  .download-btn:active { transform: scale(0.97); }
+
+  .features {
+    display: flex;
+    justify-content: space-around;
+    margin: 24px 0;
+  }
+  .feature {
+    text-align: center;
+  }
+  .feature .icon {
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+  .feature .label {
+    color: #FF4D6B;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: 1px;
+  }
+
+  .footer {
+    text-align: center;
+    color: #A07683;
+    font-size: 9px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .hidden { display: none; }
+
+  .clipboard-hint {
+    background: rgba(56, 233, 155, 0.1);
+    border: 1px solid #38E99B;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 16px;
+    color: #38E99B;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="brand">
+    <h1>SHASHI TRIGGER</h1>
+    <p>NEURAL GAMING CONTROL</p>
+  </div>
+
+  <div class="hero-card">
+    <div class="crown">♛</div>
+    <h2>You've Been Referred!</h2>
+    <p>Get SHASHI TRIGGER Premium — the ultimate floating gaming control for your mobile.</p>
+  </div>
+
+  <div id="referralSection" class="hidden">
+    <div class="referral-box">
+      <div class="label">🎁 YOUR REFERRAL CODE</div>
+      <div class="code" id="refCode">------</div>
+      <div class="sub">Use this code in the app after installation</div>
+    </div>
+
+    <button class="copy-btn" id="copyBtn" onclick="copyCode()">
+      📋 COPY CODE TO CLIPBOARD
+    </button>
+
+    <div class="clipboard-hint hidden" id="clipboardHint">
+      ✅ Code copied! It will auto-fill when you open the app.
+    </div>
+  </div>
+
+  <div class="steps">
+    <h3>⚡ HOW TO REDEEM YOUR CODE</h3>
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">Tap <strong>COPY CODE</strong> above — code saved to clipboard</div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">Download and install SHASHI TRIGGER below</div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">Sign in with Google and open the referral screen</div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-text">Code auto-fills — or paste manually. Done! 🎉</div>
+    </div>
+  </div>
+
+  <a href="https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/shashi-trigger.apk"
+     class="download-btn" id="downloadBtn">
+     ⬇  DOWNLOAD SHASHI TRIGGER APK
+  </a>
+
+  <div class="features">
+    <div class="feature"><div class="icon">⚡</div><div class="label">ULTRA FAST</div></div>
+    <div class="feature"><div class="icon">🎯</div><div class="label">MULTI TARGET</div></div>
+    <div class="feature"><div class="icon">♛</div><div class="label">PREMIUM UI</div></div>
+    <div class="feature"><div class="icon">🛡️</div><div class="label">SECURE</div></div>
+  </div>
+
+  <div class="footer">
+    SHASHI TRIGGER © 2026  •  DEVELOPED BY SHASHI HACKER
+  </div>
+
+</div>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const refCode = (params.get("ref") || "").toUpperCase();
+  const referalSection = document.getElementById("referralSection");
+  const refCodeEl = document.getElementById("refCode");
+  const copyBtn = document.getElementById("copyBtn");
+  const clipboardHint = document.getElementById("clipboardHint");
+
+  if (/^[A-Z0-9]{6}$/.test(refCode)) {
+    referalSection.classList.remove("hidden");
+    refCodeEl.textContent = refCode;
+
+    // Auto-copy to clipboard on page load
+    navigator.clipboard.writeText(refCode).then(() => {
+      copyBtn.textContent = "✅ CODE COPIED!";
+      copyBtn.classList.add("copied");
+      clipboardHint.classList.remove("hidden");
+    }).catch(() => {
+      // Clipboard failed - user must tap button
+    });
+  } else {
+    // No ref code - hide section
+    referalSection.classList.add("hidden");
+  }
+
+  function copyCode() {
+    if (!refCode) return;
+    navigator.clipboard.writeText(refCode).then(() => {
+      copyBtn.textContent = "✅ CODE COPIED!";
+      copyBtn.classList.add("copied");
+      clipboardHint.classList.remove("hidden");
+    }).catch(() => {
+      alert("Could not copy. Please select the code manually: " + refCode);
+    });
+  }
+</script>
+</body>
+</html>
